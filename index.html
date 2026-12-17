@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argo, la barre des tâches et l'explorateur de fichiers pour Windows</title>
+<meta name="description" content="Une barre des tâches, un explorateur de fichiers et un gestionnaire des tâches pour Windows 11, faits par Djamel Lazreg pour lui et ses amis.">
+<meta property="og:title" content="Argo">
+<meta property="og:description" content="Une barre des tâches, un explorateur de fichiers et un gestionnaire des tâches pour Windows 11.">
+<meta property="og:image" content="https://drrakendu78.github.io/argo/medias/partage.jpg">
+<meta property="og:url" content="https://drrakendu78.github.io/argo/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1428">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="polices/Inter-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="medias/fond.webp" as="image">
+<link rel="stylesheet" href="site.css">
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('anime');</script>
+<script src="medias/pieces.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="fond" aria-hidden="true"></div>
+<div class="voile" aria-hidden="true"></div>
+
+<header class="haut" data-haut>
+  <div class="page">
+    <a class="marque" href="./"><img src="images/argo.webp" alt="" width="30" height="30">Argo</a>
+    <nav aria-label="Parties">
+      <a href="#barre">La barre</a>
+      <a href="#widgets">Les widgets</a>
+      <a href="#fichiers">Argo Fichiers</a>
+      <a href="#gestionnaire">Le gestionnaire</a>
+      <a href="#installation">Installation</a>
+    </nav>
+    <a class="telecharger petit" href="https://github.com/drrakendu78/argo/releases/latest">Télécharger</a>
+  </div>
+</header>
+
+<main>
+  <section class="ouverture">
+    <div class="page">
+      <div class="entree">
+        <div>
+          <h1 data-titre>Argo</h1>
+          <p class="chapo" data-entree="monte">Une barre des tâches, un explorateur de fichiers et un gestionnaire des tâches pour Windows&nbsp;11, que j'ai faits pour moi et mes amis. <strong>Ils remplacent ceux de Windows et s'installent ensemble.</strong></p>
+        </div>
+        <div class="actions" data-entree="monte">
+          <a class="telecharger" href="https://github.com/drrakendu78/argo/releases/latest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+            Télécharger pour Windows
+          </a>
+          <span class="meta" data-meta>Gratuit · Windows 11, 64 bits · 71&nbsp;Mo · version 1.0.0</span>
+        </div>
+      </div>
+
+      <figure class="film" id="video" data-entree="bascule">
+        <div class="film-cadre">
+          <video data-film src="video/argo.mp4" poster="medias/video-affiche.webp" muted loop playsinline preload="metadata" controls width="1920" height="1080"></video>
+          <button class="son son-film" type="button" aria-pressed="false" data-son-film>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="ecoute" d="m16 9 6 6M22 9l-6 6"/><path class="coupe" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            <span class="ecoute">Mettre le son</span><span class="coupe">Couper le son</span>
+          </button>
+        </div>
+        <figcaption>La barre qui suit ta musique, ses thèmes, ses tailles et ses positions, les widgets, le menu Démarrer, Argo Fichiers avec Claude, le gestionnaire des tâches et l'installation. Une minute, avec le son.</figcaption>
+      </figure>
+
+      <nav class="pieces" aria-label="Les trois parties d'Argo" data-entree="monte">
+        <a class="piece" href="#barre"><img src="images/voilier.webp" alt="" width="58" height="58"><strong>La barre</strong><span>Tes applis, ton menu Démarrer et 70 widgets, à la place de la barre des tâches.</span><em>Voir la barre</em></a>
+        <a class="piece" href="#fichiers"><img src="images/dossier.webp" alt="" width="58" height="58"><strong>Argo Fichiers</strong><span>L'explorateur qui ouvre tes dossiers, avec Claude dedans.</span><em>Voir Argo Fichiers</em></a>
+        <a class="piece" href="#gestionnaire"><img src="images/caisse.webp" alt="" width="58" height="58"><strong>Le gestionnaire des tâches</strong><span>Onze pages, à un clic droit de la barre.</span><em>Voir le gestionnaire</em></a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="page">
+    <section class="partie" id="barre">
+      <div class="partie-tete">
+        <img class="embleme-titre" src="images/voilier.webp" alt="" width="60" height="60" data-entree="zoom">
+        <h2 data-titre>La barre</h2>
+        <p class="grand" data-titre>Elle bat sur ta <em>musique</em>.</p>
+      </div>
+
+    <div class="barre-zone" data-entree="monte">
+      <div class="indice">
+        <button class="son" type="button" aria-pressed="false" data-son>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="ecoute" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="coupe" d="m16 9 6 6M22 9l-6 6"/></svg>
+          <span class="ecoute">Écouter la musique</span><span class="coupe">Couper la musique</span>
+        </button>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V4.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10.5a1.5 1.5 0 0 1 3 0V12"/><path d="M15 11.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5.2-3l-2.3-4a1.5 1.5 0 0 1 2.6-1.5L9 15V9"/></svg>Clique sur le voilier ou sur le volume.</span>
+      </div>
+      <div class="barre-vive" data-scene>
+        <img class="barre-fixe" src="medias/barre.webp" alt="La barre d'Argo : les applis épinglées, le voilier du menu Démarrer, la recherche, les jeux, la météo, la prochaine prière, le calendrier, le processeur, le volume et l'heure." width="2467" height="109">
+        <video src="medias/barre.webm" poster="medias/barre.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+        <img class="volet" id="volet-menu" src="medias/menu.webp" alt="Le menu Démarrer d'Argo : la recherche, les applis épinglées et huit réglages rapides." width="920" height="934" hidden>
+        <img class="volet" id="volet-volume" src="images/scene-volume.webp" alt="Le volume d'Argo : le volume général, les sorties audio et le volume de chaque appli." width="384" height="532" hidden>
+        <button class="point" type="button" data-volet="volet-menu" data-tuile="start" aria-expanded="false" aria-label="Ouvrir le menu Démarrer d'Argo" hidden></button>
+        <button class="point" type="button" data-volet="volet-volume" data-tuile="volume" aria-expanded="false" aria-label="Ouvrir le volume" hidden></button>
+      </div>
+    </div>
+
+      <div class="colonnes texte" data-entree="monte">
+        <p>Elle prend la place de la barre des tâches de Windows, qu'elle cache, et te la rend quand tu la fermes. Tu la mets en bas, en haut ou sur un côté&nbsp;; tu choisis sa taille, son thème et sa teinte. Ses thèmes en verre liquide font voir le bureau derrière elle, déformé comme à travers une lentille, en direct.</p>
+        <p>Le voilier ouvre son menu Démarrer&nbsp;: la recherche, tes applis épinglées et les réglages rapides, comme le Bluetooth ou Ne pas déranger. Un clic droit sur une appli de la barre la ferme, l'épingle ou la lance en administrateur.</p>
+      </div>
+
+      <div class="sous-tete">
+        <h3 data-titre><em>14</em> thèmes, <em>8</em> teintes de verre, <em>4</em> tailles, <em>4</em> positions</h3>
+        <p class="consigne">Elle les passe toute seule. Clique pour choisir.</p>
+      </div>
+
+      <div data-barres data-entree="bascule">
+        <div class="scene scene-barres">
+          <div class="camera" data-camera></div>
+        </div>
+        <div class="choix">
+          <div class="groupe" role="group" aria-label="Thème">
+            <span>Thème</span>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="verre">Verre liquide iOS</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="mat">Verre liquide mat</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="argo">Argo</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="givre">Givre</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="beige">Beige</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="obsidienne">Noir obsidienne</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="noir">Noir OLED pur</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="transparent">Entièrement transparent</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="cobalt">Bleu cobalt</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="sarcelle">Bleu sarcelle</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="cerule">Bleu céruléen</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="violet">Violet profond</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="rose">Rose vif</button>
+            <button class="puce" type="button" data-groupe="theme" data-valeur="orange">Orange mandarine</button>
+          </div>
+          <div class="groupe" role="group" aria-label="Teinte du verre">
+            <span>Teinte du verre</span>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="cristal">Cristal</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="azur">Bleu azur</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="violet">Violet cyber</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="menthe">Menthe émeraude</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="fume">Fumé minuit</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="quartz">Quartz rose</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="ambre">Ambre doré</button>
+            <button class="puce" type="button" data-groupe="teinte" data-valeur="ocean">Océan profond</button>
+          </div>
+          <div class="groupe" role="group" aria-label="Taille">
+            <span>Taille</span>
+            <button class="puce" type="button" data-groupe="taille" data-valeur="xs">Très petite</button>
+            <button class="puce" type="button" data-groupe="taille" data-valeur="compact">Petite</button>
+            <button class="puce" type="button" data-groupe="taille" data-valeur="medium">Moyenne</button>
+            <button class="puce" type="button" data-groupe="taille" data-valeur="large">Grande</button>
+          </div>
+          <div class="groupe" role="group" aria-label="Position">
+            <span>Position</span>
+            <button class="puce" type="button" data-groupe="position" data-valeur="bas">En bas</button>
+            <button class="puce" type="button" data-groupe="position" data-valeur="haut">En haut</button>
+            <button class="puce" type="button" data-groupe="position" data-valeur="gauche">À gauche</button>
+            <button class="puce" type="button" data-groupe="position" data-valeur="droite">À droite</button>
+          </div>
+        </div>
+      </div>
+
+      <h3 data-titre>Ce qu'elle fait aussi</h3>
+      <dl class="liste" data-entree="monte">
+        <div><dt><kbd>Alt</kbd>&nbsp;+&nbsp;<kbd>Tab</kbd></dt><dd>Ouvre son propre sélecteur de fenêtres, avec l'aperçu en direct de chacune. Celui de Windows revient d'un réglage.</dd></div>
+        <div><dt>Les fenêtres réduites</dt><dd>Une fenêtre réduite depuis la barre y entre en génie, comme sur Mac, et en ressort de même. Ou en fondu, en glissé, ou comme Windows le fait.</dd></div>
+        <div><dt>La bulle</dt><dd>La barre se bombe sous la souris, et les icônes grossissent pour qu'on les vise mieux.</dd></div>
+        <div><dt>La musique</dt><dd>Quand une appli joue de la musique, la bulle bat à son rythme. Seul le son de cette appli compte, pas celui du reste du PC.</dd></div>
+        <div><dt>Le plein écran</dt><dd>Elle s'efface pendant les jeux et les vidéos en plein écran.</dd></div>
+        <div><dt>Les widgets sur le bureau</dt><dd>Clic droit sur un widget, «&nbsp;Poser sur le bureau&nbsp;»&nbsp;: il reste au-dessus des fenêtres, là où tu le poses. Tiré hors de la barre, un widget s'en va.</dd></div>
+        <div><dt>Le lecteur flottant</dt><dd>Le widget En lecture se pose en petit lecteur&nbsp;: la pochette, le titre, et les boutons précédent, lecture, suivant. Il montre les paroles si tu l'actives.</dd></div>
+        <div><dt>L'encoche</dt><dd>En option, une encoche noire en haut de l'écran&nbsp;; un widget lâché là s'y range.</dd></div>
+        <div><dt>Les images flottantes</dt><dd>Un GIF ou une image gardé au-dessus de toutes les fenêtres, dans un fin cadre de verre. La molette le grandit, un clic droit le ferme.</dd></div>
+        <div><dt>Le premier lancement</dt><dd>Un guide en cinq étapes&nbsp;: la langue, la couleur, la place de la barre, les premiers widgets et l'animation des fenêtres.</dd></div>
+        <div><dt>Annuler</dt><dd>Clic droit sur la barre, «&nbsp;Annuler la dernière action&nbsp;»&nbsp;: un widget enlevé par erreur revient.</dd></div>
+        <div><dt>Les lecteurs d'écran</dt><dd>Le Narrateur et NVDA lisent ses panneaux. Si les effets d'animation sont coupés dans Windows, elle bouge moins.</dd></div>
+      </dl>
+    </section>
+
+    <section class="partie" id="widgets">
+      <div class="partie-tete">
+        <h2 data-titre>Ses <em data-compteur>70</em> widgets</h2>
+        <p class="consigne">Clique sur une tuile de la barre&nbsp;: son panneau s'ouvre au-dessus, comme sur ton bureau.</p>
+      </div>
+
+      <div data-panneaux data-entree="bascule">
+        <div class="scene scene-panneaux">
+          <div class="camera" data-camera>
+            <img class="barre-panneaux" src="medias/barres/t-verre.webp" alt="" data-boite="t-verre">
+            <img class="panneau" src="medias/panneaux/games.webp" alt="Le Gaming Hub : les jeux installés, et l'interrupteur du mode jeu." data-panneau="games">
+            <img class="panneau" src="medias/panneaux/weather.webp" alt="La météo de Paris : la température, les prochaines heures et les sept jours." data-panneau="weather">
+            <img class="panneau" src="medias/panneaux/prayer.webp" alt="Les heures de prière à Paris : la prochaine prière et son compte à rebours, les cinq prières et le lever du soleil, et le rappel avant l'adhan." data-panneau="prayer">
+            <img class="panneau" src="medias/panneaux/calendar.webp" alt="Le calendrier de décembre 2026, avec la journée d'aujourd'hui et un champ pour ajouter un événement." data-panneau="calendar">
+            <img class="panneau" src="medias/panneaux/cpu.webp" alt="Le moniteur système : les courbes du processeur, de la mémoire, de la carte graphique et du réseau, les applis qui prennent le plus de mémoire et la place sur les disques." data-panneau="cpu">
+            <img class="panneau" src="medias/panneaux/clock.webp" alt="L'horloge : l'heure, une horloge à aiguilles, le mois, l'heure à UTC, New York et Londres, et un minuteur rapide." data-panneau="clock">
+          </div>
+        </div>
+        <ul class="legende">
+          <li><button type="button" data-choix="games"><b>Gaming Hub</b>Les jeux du PC, et le mode jeu&nbsp;: devant un jeu, la barre se retire de tous les écrans.</button></li>
+          <li><button type="button" data-choix="weather"><b>Météo</b>Les prochaines heures et la semaine.</button></li>
+          <li><button type="button" data-choix="prayer"><b>Heures de prière</b>La prochaine et son compte à rebours, et un rappel avant l'adhan.</button></li>
+          <li><button type="button" data-choix="calendar"><b>Calendrier</b>Le mois, la journée, et un événement qui s'ajoute en une ligne.</button></li>
+          <li><button type="button" data-choix="cpu"><b>Moniteur système</b>La dernière minute du processeur, de la mémoire, de la carte graphique et du réseau, et la place sur les disques.</button></li>
+          <li><button type="button" data-choix="clock"><b>Horloge</b>Le mois, trois fuseaux et un minuteur de 5, 15 ou 25 minutes.</button></li>
+        </ul>
+        <p class="source">Dessinés par Argo lui-même, sans écran, avec les données de mon PC, puis posés sur mon fond d'écran. La météo et les prières sont réglées sur Paris.</p>
+      </div>
+
+      <div class="galerie" data-entree="galerie">
+        <figure><img src="images/widget-desk-widgets.webp" alt="La liste des widgets à poser sur le bureau : météo, calendrier, horloge, en lecture, cadre image, heures de prière, tâches et notes rapides." width="504" height="627" loading="lazy"><figcaption><b>Widgets du bureau</b> · ceux qui vivent sur le bureau, sous toutes les applis.</figcaption></figure>
+        <figure><img src="images/widget-hidden-tray.webp" alt="Les icônes cachées de la zone de notification." width="355" height="359" loading="lazy"><figcaption><b>Icônes cachées</b> · la zone de notification de Windows.</figcaption></figure>
+        <figure><img src="images/widget-brightness.webp" alt="La luminosité de deux écrans, réglable pour chacun." width="534" height="306" loading="lazy"><figcaption><b>Luminosité</b> · chaque écran, et la molette sur la tuile.</figcaption></figure>
+        <figure><img src="images/widget-desktops.webp" alt="Les bureaux virtuels, et un bouton pour en créer un." width="474" height="303" loading="lazy"><figcaption><b>Bureaux virtuels</b> · la molette sur la tuile passe de l'un à l'autre.</figcaption></figure>
+        <figure><img src="images/widget-keyboard.webp" alt="La disposition du clavier : Français (France)." width="504" height="198" loading="lazy"><figcaption><b>Disposition du clavier</b> · d'un clic.</figcaption></figure>
+      </div>
+
+      <h3 data-titre>Les 70, par famille</h3>
+      <div class="mur" data-mur aria-hidden="true"></div>
+      <div class="catalogue" data-entree="monte">
+        <div class="famille"><h4>Système <span>24</span></h4><ul><li>Réglages rapides</li><li>Wi-Fi</li><li>Processeur</li><li>Mémoire</li><li>Micro</li><li>Top processeur</li><li>Top mémoire</li><li>Carte graphique</li><li>Moniteur système</li><li>Moniteur système (icône)</li><li>Température CPU</li><li>Temp. GPU</li><li>Compilations</li><li>Ping</li><li>Réseau</li><li>Batteries des appareils</li><li>Batterie</li><li>Stockage libre</li><li>Icônes cachées</li><li>Éjecter USB</li><li>Luminosité</li><li>Volume</li><li>Disposition du clavier</li><li>Bureaux virtuels</li></ul></div>
+        <div class="famille"><h4>Productivité <span>10</span></h4><ul><li>Temps d'écran</li><li>Calendrier</li><li>Minuteur Focus</li><li>Tâches</li><li>Fil de la journée</li><li>Notifications</li><li>Presse-papiers</li><li>Notes rapides</li><li>App Folder</li><li>Étagère</li></ul></div>
+        <div class="famille"><h4>Utilitaires <span>10</span></h4><ul><li>Horloge</li><li>Recherche</li><li>Horloges mondiales</li><li>Météo</li><li>Heures de prière</li><li>Récemment ouverts</li><li>Lever et coucher du soleil</li><li>Dossiers rapides</li><li>Chronomètre</li><li>Widgets du bureau</li></ul></div>
+        <div class="famille"><h4>IA <span>7</span></h4><ul><li>Claude</li><li>ChatGPT</li><li>Gemini</li><li>Antigravity</li><li>Grok</li><li>DeepSeek</li><li>GLM</li></ul></div>
+        <div class="famille"><h4>Applications <span>5</span></h4><ul><li>Applications épinglées et ouvertes</li><li>Gaming Hub</li><li>Jeux</li><li>Piles</li><li>Vela</li></ul></div>
+        <div class="famille"><h4>Social <span>5</span></h4><ul><li>Gmail</li><li>X</li><li>YouTube</li><li>Instagram</li><li>TikTok</li></ul></div>
+        <div class="famille"><h4>Revenus <span>4</span></h4><ul><li>Stripe</li><li>Polar</li><li>Dodo Payments</li><li>DataFast</li></ul></div>
+        <div class="famille"><h4>Développeur <span>3</span></h4><ul><li>GitHub</li><li>LeetCode</li><li>Compteur API</li></ul></div>
+        <div class="famille"><h4>Média <span>2</span></h4><ul><li>Cadre image</li><li>En lecture</li></ul></div>
+      </div>
+    </section>
+
+    <section class="partie" id="fichiers">
+      <div class="partie-tete">
+        <img class="embleme-titre" src="images/dossier.webp" alt="" width="60" height="60" data-entree="zoom">
+        <h2 data-titre>Argo Fichiers</h2>
+        <p class="grand" data-titre>L'explorateur qui ouvre tes dossiers, avec <em>Claude</em> dedans.</p>
+      </div>
+
+      <div data-vitrine-fichiers>
+        <div class="commandes">
+          <p>Le même dossier, avec et sans Claude. Essaie <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>I</kbd> ici aussi.</p>
+          <button class="bascule" type="button" aria-pressed="false" data-bascule>
+            <kbd>Ctrl</kbd><kbd>I</kbd><span data-etiquette>Ouvrir Claude</span>
+          </button>
+        </div>
+        <div class="scene scene-fenetre scene-fichiers" data-entree="ouvre">
+          <div class="icone-bureau"><img src="images/dossier.webp" alt="" width="58" height="58">Images</div>
+          <div class="fenetre">
+            <img src="images/fichiers.webp" alt="Argo Fichiers ouvert sur un dossier d'images : les vignettes, la barre de gauche et le chemin du dossier." width="1600" height="1012" loading="lazy">
+            <img class="claude" data-claude src="images/fichiers-claude.webp" alt="Le même dossier avec le panneau Claude à droite, et ses boutons Chercher, Renommer, Résumer, Ranger et Ménage C:." width="1600" height="1012" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="colonnes texte" data-entree="monte">
+        <p>Il ouvre tes dossiers à la place de l'Explorateur&nbsp;: un dossier, <kbd>Win</kbd>&nbsp;+&nbsp;<kbd>E</kbd>, la Corbeille ou Ce PC. Il a des onglets, des vignettes, un panneau d'aperçu, et une fiche quand la souris s'arrête sur un fichier. <kbd>Espace</kbd> montre un fichier en grand, sans l'ouvrir.</p>
+        <p><kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>I</kbd> ouvre Claude dans la fenêtre. Il propose, tu valides, et <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Z</kbd> annule. Il passe par ton compte Claude, avec Claude Code installé sur le PC, et ne tourne que le temps de te répondre.</p>
+      </div>
+
+      <h3 data-titre>Claude, dans la fenêtre</h3>
+      <dl class="liste deux" data-entree="monte">
+        <div><dt>Cinq boutons</dt><dd>Chercher, Renommer, Résumer, Ranger et Ménage C:, ou une question écrite. Un clic droit sur un fichier propose aussi «&nbsp;Demander à Claude…&nbsp;», «&nbsp;Résumer avec Claude&nbsp;» et «&nbsp;Renommer avec Claude&nbsp;».</dd></div>
+        <div><dt>Rien ne bouge sans toi</dt><dd>Ses propositions arrivent en cartes à cocher. Renommer et ranger n'écrasent jamais rien, et un seul <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Z</kbd> défait tout.</dd></div>
+        <div><dt>Ce qu'il voit</dt><dd>Le dossier ouvert et ses sous-dossiers. Pour un autre dossier, il te le demande. Le dossier de Windows lui reste fermé, quoi qu'il demande.</dd></div>
+        <div><dt>Le ménage de C:</dt><dd>Il ne vide que des caches qu'Argo Fichiers trouve lui-même, jamais un chemin donné par Claude.</dd></div>
+      </dl>
+
+      <h3 data-titre>Tout ce qu'il sait faire</h3>
+      <dl class="liste deux" data-entree="monte">
+        <div><dt>Renommer en masse</dt><dd>Rechercher et remplacer, même avec des expressions régulières, un modèle avec compteur, la casse, un préfixe ou un suffixe. Les noms en double se voient avant de valider.</dd></div>
+        <div><dt>Ranger</dt><dd>L'organisateur range les fichiers d'un dossier selon tes règles. L'étagère rassemble des fichiers pris dans plusieurs dossiers, puis les copie ou les déplace d'un coup.</dd></div>
+        <div><dt>Trouver</dt><dd><kbd>Alt</kbd>&nbsp;+&nbsp;<kbd>Espace</kbd> ouvre une recherche par-dessus n'importe quelle appli&nbsp;: les applis, les fichiers, les dossiers, les favoris de Chrome et d'Edge, et les petits calculs.</dd></div>
+        <div><dt>Aller vite</dt><dd><kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>G</kbd> saute à un dossier ouvert, récent ou en favori. <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Maj</kbd>&nbsp;+&nbsp;<kbd>P</kbd> ouvre la palette de commandes. Une barre de favoris se met sous l'adresse, comme dans un navigateur.</dd></div>
+        <div><dt>Convertir</dt><dd>Des images en PDF, les pages d'un PDF en images&nbsp;; du Markdown, du HTML ou du texte en PDF ou en DOCX&nbsp;; DOCX, EPUB et ODT en texte&nbsp;; les tableaux CSV, XLSX, XLS, ODS et JSON&nbsp;; l'audio et la vidéo.</dd></div>
+        <div><dt>Les archives</dt><dd>Une archive s'ouvre comme un dossier.</dd></div>
+        <div><dt>La place sur le disque</dt><dd>La page Utilisation montre où va la place sous un dossier ou un disque, et son onglet Doublons trouve les fichiers identiques.</dd></div>
+        <div><dt>Copier sans crainte</dt><dd>La copie avance dans la barre d'état. Un nom déjà pris pose la question comme Windows&nbsp;11. <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Z</kbd> annule, <kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>Y</kbd> refait.</dd></div>
+        <div><dt>Pour coder</dt><dd>Git dans la barre d'état&nbsp;: la branche, les commits en avance ou en retard, Pull, Push, Sync et Fetch. Et les empreintes MD5, SHA-1, SHA-256, SHA-384, SHA-512 et CRC32 d'un fichier, à comparer à celle attendue.</dd></div>
+        <div><dt>À ta façon</dt><dd>Des thèmes de couleurs et d'icônes, une boutique de thèmes, des raccourcis à changer, et ton programme pour chaque type de fichier.</dd></div>
+      </dl>
+    </section>
+
+    <section class="partie" id="gestionnaire">
+      <div class="partie-tete">
+        <img class="embleme-titre" src="images/caisse.webp" alt="" width="60" height="60" data-entree="zoom">
+        <h2 data-titre>Le gestionnaire des tâches</h2>
+        <p class="grand" data-titre>Onze pages, à un clic droit de la barre.</p>
+      </div>
+
+      <div data-onglets>
+        <div class="commandes">
+          <p>Cinq de ses pages, dessinées par le gestionnaire lui-même, sans écran, avec les données de mon PC.</p>
+          <div class="onglets" role="tablist" aria-label="Pages du gestionnaire">
+            <button type="button" role="tab" aria-selected="true" aria-controls="vue-processus">Processus</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="vue-performances">Performances</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="vue-services">Services</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="vue-ralentit">Ce qui ralentit</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="vue-parametres">Paramètres</button>
+          </div>
+        </div>
+        <div class="scene scene-gest" data-entree="cote">
+          <div class="fenetre">
+            <img class="vue visible" id="vue-processus" src="images/gestionnaire-processus.webp" alt="La liste des processus, avec les colonnes Processeur, Mémoire, Disque, Réseau et GPU colorées selon la charge, et la barre de gauche avec les onze pages." width="1400" height="1055" loading="lazy">
+            <img class="vue" id="vue-performances" src="images/gestionnaire-performances.webp" alt="La page Performances : la courbe du processeur, et les vignettes de la mémoire, des disques, du réseau et de la carte graphique." width="1400" height="1055" loading="lazy">
+            <img class="vue" id="vue-services" src="images/gestionnaire-services.webp" alt="La page Services : les services de Windows, leur description et leur état." width="1400" height="1055" loading="lazy">
+            <img class="vue" id="vue-ralentit" src="images/gestionnaire-ralentit.webp" alt="La page Ce qui ralentit : aucun processus n'utilise plus que d'habitude, et les pilotes fonctionnent normalement." width="1400" height="1055" loading="lazy">
+            <img class="vue" id="vue-parametres" src="images/gestionnaire-parametres.webp" alt="La page Paramètres : le thème, la fermeture dans la zone de notification, le démarrage avec Windows, le réseau par processus et la température du GPU." width="1400" height="1055" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="colonnes texte" data-entree="monte">
+        <p>Il s'ouvre depuis le clic droit sur la barre. Chaque processus y est coloré selon ce qu'il prend au processeur, à la mémoire, au disque, au réseau et à la carte graphique.</p>
+        <p>Ses onze pages sont dans la barre de gauche, de Processus à Vitesse.</p>
+      </div>
+
+      <div class="memoire" data-entree="monte">
+        <p class="memoire-titre">Mémoire vive utilisée par le gestionnaire des tâches</p>
+        <div class="memoire-ligne"><span>Windows</span><span class="piste"><i style="--v: 1"></i></span><span class="mo">165&nbsp;Mo</span></div>
+        <div class="memoire-ligne argo"><span>Argo</span><span class="piste"><i style="--v: 0.218"></i></span><span class="mo">36&nbsp;Mo</span></div>
+        <p class="memoire-fois"><em>4,6</em> fois moins</p>
+        <p class="memoire-note">Mesuré sur mon PC, sous Windows&nbsp;11.</p>
+      </div>
+
+      <h3 data-titre>Ses onze pages</h3>
+      <dl class="liste" data-entree="monte">
+        <div><dt>Processus</dt><dd>Les applis et les processus, colorés selon leur charge, groupés par appli.</dd></div>
+        <div><dt>Performances</dt><dd>Les courbes du processeur, de la mémoire, de chaque disque, du réseau et de la carte graphique.</dd></div>
+        <div><dt>Historique des applications</dt><dd>Minute par minute&nbsp;: le processeur, la mémoire, le disque, le réseau et l'appli qui en prenait le plus.</dd></div>
+        <div><dt>Démarrage</dt><dd>Les programmes lancés avec Windows, à activer ou à couper, et ce qu'ils coûtent au démarrage.</dd></div>
+        <div><dt>Utilisateurs</dt><dd>Ce que prend chaque session ouverte.</dd></div>
+        <div><dt>Détails</dt><dd>Chaque processus avec son PID, sa mémoire et sa ligne de commande.</dd></div>
+        <div><dt>Services</dt><dd>Les services de Windows, à démarrer ou à arrêter.</dd></div>
+        <div><dt>Ce qui ralentit</dt><dd>Un processus qui prend plus que d'habitude, et les pilotes qui occupent le processeur.</dd></div>
+        <div><dt>Règles</dt><dd>Quand un programme prend trop de processeur trop longtemps, sa priorité baisse, ou tu es seulement prévenu.</dd></div>
+        <div><dt>Vitesse</dt><dd>Les profils Jeu et Travail, vider le cache mémoire, bloquer les publicités par le fichier hosts, un NTFS plus rapide. Avec les droits d'administrateur.</dd></div>
+        <div><dt>Paramètres</dt><dd>Le thème, la fermeture dans la zone de notification, le démarrage avec Windows, le réseau par processus.</dd></div>
+      </dl>
+    </section>
+
+    <section class="partie" id="installation">
+      <div class="partie-tete">
+        <h2 data-titre>Installation</h2>
+      </div>
+      <div class="installation">
+        <ol class="etapes texte" data-entree="monte">
+          <li>Télécharge <strong>Installer Argo</strong>, puis ouvre-le.</li>
+          <li>Windows affiche «&nbsp;Windows a protégé votre ordinateur&nbsp;»&nbsp;: clique sur <strong>Informations complémentaires</strong>, puis sur <strong>Exécuter quand même</strong>. Il prévient parce qu'Argo n'est pas signé avec un certificat de développeur, qui est payant.</li>
+          <li>L'installation se fait pour ton compte Windows, sans droits d'administrateur. Argo se met sur le Bureau et dans le menu Démarrer, se lance au démarrage de Windows, et s'ouvre à la fin.</li>
+        </ol>
+        <div class="demo" data-entree="bascule">
+          <div class="fenetre-inst" data-installateur aria-live="polite">
+            <div class="emblemes">
+              <span class="embleme" data-piece><img src="images/voilier.webp" alt="La barre"><i class="coche"><svg viewBox="0 0 16 16" fill="none" stroke="#10183a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></i></span>
+              <span class="embleme" data-piece><img src="images/dossier.webp" alt="Argo Fichiers"><i class="coche"><svg viewBox="0 0 16 16" fill="none" stroke="#10183a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></i></span>
+              <span class="embleme" data-piece><img src="images/caisse.webp" alt="Le gestionnaire des tâches"><i class="coche"><svg viewBox="0 0 16 16" fill="none" stroke="#10183a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></i></span>
+            </div>
+            <p class="inst-titre" data-inst-titre>Installer Argo</p>
+            <p class="inst-sous" data-inst-sous>La barre, Argo Fichiers et le gestionnaire des tâches.</p>
+            <div class="inst-bas">
+              <div class="inst-piste"><div class="inst-plein" data-inst-plein></div></div>
+              <span class="inst-pastille" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="#10183a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+            </div>
+          </div>
+          <button class="lancer" type="button" data-lancer>Voir l'installation</button>
+        </div>
+      </div>
+
+      <div class="etats" data-entree="monte">
+        <figure>
+          <img src="images/etat-mise-a-jour.webp" alt="La fenêtre de mise à jour : Mise à jour d'Argo, la barre revient dans un instant, avec tes réglages." width="880" height="600" loading="lazy">
+          <figcaption>Une mise à jour s'installe par-dessus et garde tes réglages.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/etat-attente.webp" alt="La fenêtre en attente : Ferme Argo Fichiers pour continuer." width="880" height="600" loading="lazy">
+          <figcaption>Si une fenêtre d'Argo Fichiers est ouverte, elle attend que tu la fermes.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/etat-desinstaller.webp" alt="La fenêtre de désinstallation : Désinstaller Argo ? La barre des tâches et l'Explorateur de Windows reviennent." width="880" height="600" loading="lazy">
+          <figcaption>La désinstallation demande d'abord, puis rend la barre et l'Explorateur de Windows.</figcaption>
+        </figure>
+      </div>
+
+      <div class="encadre" data-entree="monte">
+        <a class="telecharger" href="https://github.com/drrakendu78/argo/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Télécharger pour Windows
+        </a>
+        <div>
+          <p class="meta" data-meta>Gratuit · Windows 11, 64 bits · 71&nbsp;Mo · version 1.0.0</p>
+          <p class="empreinte">Pour vérifier que le fichier vient bien d'ici, son empreinte SHA-256&nbsp;:<code data-empreinte>2353b63f42fe42bbb9710ce6c9cec3b95381ee246bc60b3b87109ed315d67377</code></p>
+        </div>
+      </div>
+      <div class="colonnes texte apres">
+        <p>La barre cherche toute seule les nouvelles versions, au démarrage puis toutes les trois heures. Quand il y en a une, un bouton «&nbsp;Installer et redémarrer&nbsp;» apparaît dans le menu Démarrer. La barre vérifie la signature de la mise à jour avant de l'installer.</p>
+        <p>Pour l'enlever&nbsp;: Paramètres, Applications, Applications installées, Argo. La barre des tâches et l'Explorateur de Windows reviennent, et tes réglages restent sur le PC.</p>
+      </div>
+    </section>
+
+    <section class="partie" id="questions">
+      <div class="partie-tete">
+        <h2 data-titre>Questions</h2>
+      </div>
+      <div class="questions">
+        <details>
+          <summary>C'est gratuit&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Oui.</p>
+        </details>
+        <details>
+          <summary>Je peux revenir à la barre de Windows&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Oui&nbsp;: clic droit sur la barre, puis «&nbsp;Restaurer la barre des tâches et quitter&nbsp;». Pour enlever Argo pour de bon, désinstalle-le depuis les Applications installées.</p>
+        </details>
+        <details>
+          <summary>Et si je préfère garder l'Explorateur&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Dans les réglages d'Argo Fichiers, tu peux rendre les dossiers et <kbd>Win</kbd>&nbsp;+&nbsp;<kbd>E</kbd> à l'Explorateur, à tout moment.</p>
+        </details>
+        <details>
+          <summary>Claude voit mes fichiers&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Seulement quand tu lui demandes quelque chose, et seulement le dossier ouvert et ses sous-dossiers&nbsp;: pour un autre, il te demande. Le dossier de Windows lui reste fermé, et rien ne bouge sans ton accord.</p>
+        </details>
+        <details>
+          <summary>Il faut un compte Claude&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Pour le panneau Claude seulement&nbsp;: il passe par Claude Code, installé et connecté sur le PC. Tout le reste d'Argo marche sans.</p>
+        </details>
+        <details>
+          <summary>Ça marche sur Windows&nbsp;10&#8239;?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <p>Argo est fait et essayé sur Windows&nbsp;11.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="partie" id="credits">
+      <div class="partie-tete">
+        <h2 data-titre>Crédits</h2>
+      </div>
+      <div class="credits">
+        <p class="createur">Argo est créé par <strong>Djamel Lazreg (drrakendu78)</strong>.</p>
+        <p class="meta">Il s'appuie sur le code de trois projets libres&nbsp;:</p>
+        <table class="lignee">
+          <thead><tr><th scope="col">Partie d'Argo</th><th scope="col">Projet d'origine</th><th scope="col">Auteur</th><th scope="col">Licence</th></tr></thead>
+          <tbody>
+            <tr><td>La barre</td><td>Lucent Obsidian</td><td>Ayoub-Yone</td><td>MIT</td></tr>
+            <tr><td>Argo Fichiers</td><td>rustyfiles</td><td>Özer Güzel (gelenmedya)</td><td>MIT</td></tr>
+            <tr><td>Le gestionnaire des tâches</td><td>WinRust</td><td>Lemxy</td><td>MIT ou Apache&nbsp;2.0</td></tr>
+          </tbody>
+        </table>
+        <p class="meta">Les textes de leurs licences sont sur la page <a href="licences.html">Licences</a>, et dans le dossier d'Argo une fois installé.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="page">
+    <span>Argo · <span data-version>version 1.0.0</span></span>
+    <span>Créé par Djamel Lazreg (drrakendu78)</span>
+  </div>
+</footer>
+</body>
+</html>

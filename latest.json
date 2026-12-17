@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "notes": "Première version d'Argo : la barre, Argo Fichiers et le gestionnaire des tâches, avec les mises à jour automatiques.",
+  "pub_date": "2026-12-17T03:53:51.561Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.0/Installer-Argo-1.0.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkpoOXhuL3kyMkxnRHJ6ZmtPd1BMN3JxKzlaNlZyUTRZMU5wVy9yMlBSTG9oSHhuR2hUdXNHWnUwcmZHYmZVVWVqNXJXNnZaMzg0Qjc1YmdvZlZuOXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc5NjMxCWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjAuZXhlCllHRUl2SnV5alNzRGNPdWJmeEVKVVRxa0FZNHN0SHk2RmNMQjFPRjVnb3AweFRpakZSVWVZTnZUbXd1RUwyYlhueHQ0QW4zb3ZxM1pVZFl4UU43TkN3PT0K",
+      "sha256": "2353b63f42fe42bbb9710ce6c9cec3b95381ee246bc60b3b87109ed315d67377",
+      "taille": 71359011
+    }
+  }
+}
