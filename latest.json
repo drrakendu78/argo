@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0",
-  "notes": "Première version d'Argo : la barre, Argo Fichiers et le gestionnaire des tâches, avec les mises à jour automatiques.",
-  "pub_date": "2026-12-17T03:53:51.561Z",
+  "version": "1.0.2",
+  "notes": "La barre ne disparaît plus après une mise en veille, un écran débranché ou un changement de thème. Au réveil du PC, elle attend les écrans au lieu de se fermer.",
+  "pub_date": "2026-12-23T23:16:45.148Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.0/Installer-Argo-1.0.0.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkpoOXhuL3kyMkxnRHJ6ZmtPd1BMN3JxKzlaNlZyUTRZMU5wVy9yMlBSTG9oSHhuR2hUdXNHWnUwcmZHYmZVVWVqNXJXNnZaMzg0Qjc1YmdvZlZuOXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc5NjMxCWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjAuZXhlCllHRUl2SnV5alNzRGNPdWJmeEVKVVRxa0FZNHN0SHk2RmNMQjFPRjVnb3AweFRpakZSVWVZTnZUbXd1RUwyYlhueHQ0QW4zb3ZxM1pVZFl4UU43TkN3PT0K",
-      "sha256": "2353b63f42fe42bbb9710ce6c9cec3b95381ee246bc60b3b87109ed315d67377",
-      "taille": 71359011
+      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.2/Installer-Argo-1.0.2.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkpheFQ0d3FUalRhcTZWdm5TQ3pIRU94NjJkSTRRU0FXeENxSVN6T29rc2tEUGVwOHBrVUpCaHhhWUxHZXRaeStwTXdJZXpMZkpnSVFqU2liZUZha0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY3ODA0CWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjIuZXhlCk1QdkhkcFNMYjZEQUZSTTZ0TGZmbWp0bklubVQ3eU9yQ1VuZzRKMlVucGdNbUoyZ3RuYmFvcm1SV25ER0FLRW5jaFEvM0RjL0o4NjZCUHZLOU1hQ0RRPT0K",
+      "sha256": "8e490bdeed30df9d07062a7c016816518300576702a8a0aded0a40062c78b134",
+      "taille": 67671648
     }
   }
 }
