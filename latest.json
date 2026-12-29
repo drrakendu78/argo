@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
-  "notes": "La barre ne disparaît plus après une mise en veille, un écran débranché ou un changement de thème. Au réveil du PC, elle attend les écrans au lieu de se fermer.",
-  "pub_date": "2026-12-23T23:16:45.148Z",
+  "version": "1.0.3",
+  "notes": "« Exécuter en tant qu'administrateur » lance maintenant aussi Windows Terminal et les autres applis du Store qui le permettent.",
+  "pub_date": "2026-12-29T23:43:06.770Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.2/Installer-Argo-1.0.2.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkpheFQ0d3FUalRhcTZWdm5TQ3pIRU94NjJkSTRRU0FXeENxSVN6T29rc2tEUGVwOHBrVUpCaHhhWUxHZXRaeStwTXdJZXpMZkpnSVFqU2liZUZha0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY3ODA0CWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjIuZXhlCk1QdkhkcFNMYjZEQUZSTTZ0TGZmbWp0bklubVQ3eU9yQ1VuZzRKMlVucGdNbUoyZ3RuYmFvcm1SV25ER0FLRW5jaFEvM0RjL0o4NjZCUHZLOU1hQ0RRPT0K",
-      "sha256": "8e490bdeed30df9d07062a7c016816518300576702a8a0aded0a40062c78b134",
-      "taille": 67671648
+      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.3/Installer-Argo-1.0.3.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkNCU2hHV1UvdStyWThzWEFieDRCeE4zZmg5SGJhbFphVHJwWllqRWVZZERHblpkZFRSNWVIdWZYZ3pJUjN5WjF3K2RERmhIVG9FWlhwVVhKWVR6WWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3Nzg2CWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjMuZXhlCmxVc3JNYSs3Z2Z1VGVXRkxaNU9kR0ZObE5reGlsRXhlZHhQV1BMVWt5TUFxT21RQVV4Vk9Fbk14RzdEQmV0U1NtaVRlb0hsR1QrZytEQ3V5L3BaWkRnPT0K",
+      "sha256": "afff794c082f538187bf8040ac3d04b1a0009df2dc67a39eac99d2357a8baccb",
+      "taille": 67844139
     }
   }
 }
