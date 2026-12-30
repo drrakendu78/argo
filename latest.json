@@ -1,13 +1,13 @@
 {
-  "version": "1.0.3",
-  "notes": "« Exécuter en tant qu'administrateur » lance maintenant aussi Windows Terminal et les autres applis du Store qui le permettent.",
-  "pub_date": "2026-12-29T23:43:06.770Z",
+  "version": "1.0.5",
+  "notes": "Corrigé : le lanceur d'Arma 3 plantait quand Argo était ouvert, et d'autres programmes pouvaient planter pour la même raison. Pendant un jeu, Argo libère maintenant la RAM quand elle est pleine à 90 %, sans toucher au jeu : ça se coupe dans Réglages › Général.",
+  "pub_date": "2026-12-30T10:45:06.901Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.3/Installer-Argo-1.0.3.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkNCU2hHV1UvdStyWThzWEFieDRCeE4zZmg5SGJhbFphVHJwWllqRWVZZERHblpkZFRSNWVIdWZYZ3pJUjN5WjF3K2RERmhIVG9FWlhwVVhKWVR6WWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3Nzg2CWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjMuZXhlCmxVc3JNYSs3Z2Z1VGVXRkxaNU9kR0ZObE5reGlsRXhlZHhQV1BMVWt5TUFxT21RQVV4Vk9Fbk14RzdEQmV0U1NtaVRlb0hsR1QrZytEQ3V5L3BaWkRnPT0K",
-      "sha256": "afff794c082f538187bf8040ac3d04b1a0009df2dc67a39eac99d2357a8baccb",
-      "taille": 67844139
+      "url": "https://github.com/drrakendu78/argo/releases/download/v1.0.5/Installer-Argo-1.0.5.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeXpuQkRZZFRPUkdRN0thWnZ3d1owK2NPSGVxR2p0OE11VDhDQzVicDlEU3MzQ1ZUd05qZi93Tlk5c0JSWUVlOEUxNWVzbzRKbW8xVnltbFhRay9OVTcrbHA4dFc3cWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI3NTA2CWZpbGU6SW5zdGFsbGVyLUFyZ28tMS4wLjUuZXhlCnRkcHgzbU03MXF4NFRCdk94bWFDc3FrWUh4d296Y3Zwa3g1MlpFQkFzWGxrSzZkRjVtRHM1Q2ozU2k1NHA0T3hHVGlIdUJISTFsSGhnN1Q3S1ozaUFBPT0K",
+      "sha256": "15119478631bb2d29a339feef7a5fdb1ed9759610932a6dd011515a32f0185bd",
+      "taille": 67847401
     }
   }
 }
